@@ -1,0 +1,33 @@
+## --- Результаты сборки (Build outputs) ---
+[Dd]ebug/
+[Debug_NonCode/
+[Rr]elease/
+x64/
+x86/
+[Bb]in/
+[Oo]bj/
+
+## --- Кэш и настройки Visual Studio ---
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## --- Инструменты сборки и пакеты ---
+project.lock.json
+project.fragment.lock.json
+artifacts/
+**/Packages/
+**/packages/
+
+## --- Временные файлы операционной системы ---
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+## --- Логи и отчеты ---
+*.log
+*.tlog
+*.log.*
